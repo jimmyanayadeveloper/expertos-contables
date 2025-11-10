@@ -1,0 +1,44 @@
+<section id="contacto" class="section-full py-20 px-4 bg-white">
+  <div class="container mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-slate-800 mb-4">Contáctanos</h2>
+      <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+        Estamos listos para ayudarte con tus necesidades contables
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+      <!-- Info -->
+      <div appInViewport (InViewportChange)="onLeftInView()" [@slideInLeft]="leftState()"
+        class="bg-linear-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl">
+        <h3 class="text-2xl font-bold text-slate-800 mb-6">Información de Contacto</h3>
+        <ul class="space-y-4 text-slate-700">
+          <li><strong>Teléfono:</strong> +57 300 123 4567</li>
+          <li><strong>Email:</strong> {{ company.email }}</li>
+          <li><strong>Dirección:</strong> {{ company.address }}</li>
+        </ul>
+        <div class="mt-8 pt-8 border-t border-blue-200">
+          <p class="text-slate-700 mb-4 font-medium">Horario de Atención:</p>
+          <p class="text-slate-600">{{ company.schedule.weekdays }}</p>
+          <p class="text-slate-600">{{ company.schedule.saturday }}</p>
+        </div>
+      </div>
+
+      <!-- WhatsApp -->
+      <div appInViewport (InViewportChange)="onRightInView()" [@slideInRight]="rightState()"
+        class="bg-linear-to-br from-green-50 to-emerald-50 p-8 rounded-2xl text-center flex flex-col justify-center">
+        <div class="text-5xl mb-4">💬</div>
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">¿Necesitas Asesoría Inmediata?</h3>
+        <p class="text-slate-600 mb-8">
+          Chatea con nosotros por WhatsApp y obtén respuesta a tus consultas contables
+          de forma rápida y personalizada.
+        </p>
+        <button (click)="openWhatsApp()"
+          class="bg-green-600 hover:bg-green-700 text-white text-lg px-8 py-4 rounded-lg w-full">
+          Chatear por WhatsApp
+        </button>
+        <p class="text-sm text-slate-500 mt-4">Respuesta en menos de 30 minutos</p>
+      </div>
+    </div>
+  </div>
+</section>

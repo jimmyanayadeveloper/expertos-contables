@@ -1,0 +1,21 @@
+<section id="servicios" class="section-full py-20 px-4 bg-white">
+  <div class="h-full">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-slate-800 mb-4">Nuestros Servicios</h2>
+      <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+        Soluciones contables y tributarias diseñadas para el éxito de tu negocio
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 container mx-auto">
+      <div *ngFor="let s of services"
+        class="bg-linear-to-br from-slate-50 to-blue-50 p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition-transform">
+        <div [ngClass]="s.color" class="w-16 h-16 rounded-xl flex items-center justify-center mb-6 text-white text-2xl">
+          <i [class]="s.icon"></i>
+        </div>
+        <h3 class="text-xl font-bold text-slate-800 mb-3">{{ s.title }}</h3>
+        <p class="text-slate-600 leading-relaxed">{{ s.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>

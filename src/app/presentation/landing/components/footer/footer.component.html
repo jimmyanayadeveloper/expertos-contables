@@ -1,0 +1,55 @@
+<footer class="bg-slate-900 text-white py-12 px-4">
+  <div class="container mx-auto grid md:grid-cols-4 gap-8 mb-8">
+    <!-- Marca -->
+    <div>
+      <div class="flex items-center gap-2 mb-4">
+        <span class="text-2xl font-bold text-blue-400">{{ company.name }}</span>
+      </div>
+      <p class="text-slate-400 leading-relaxed">
+        Tu aliado confiable en soluciones contables y tributarias.
+        Más de 5 años de experiencia al servicio de tu empresa.
+      </p>
+    </div>
+
+    <!-- Servicios -->
+    <div>
+      <h3 class="font-bold text-lg mb-4">Servicios</h3>
+      <ul class="space-y-2 text-slate-400">
+        <li class="hover:text-blue-400 cursor-pointer">Declaraciones de Renta</li>
+        <li class="hover:text-blue-400 cursor-pointer">Gestión de Nómina</li>
+        <li class="hover:text-blue-400 cursor-pointer">Contabilidad Integral</li>
+        <li class="hover:text-blue-400 cursor-pointer">Consultas DIAN</li>
+      </ul>
+    </div>
+
+    <!-- Contacto -->
+    <div>
+      <h3 class="font-bold text-lg mb-4">Contacto</h3>
+      <ul class="space-y-2 text-slate-400">
+        <li>{{ company.phone }}</li>
+        <li>{{ company.email }}</li>
+        <li>{{ company.address }}</li>
+      </ul>
+    </div>
+
+    <!-- Redes -->
+    <div>
+      <h3 class="font-bold text-lg mb-4">Síguenos</h3>
+      <div class="flex gap-4">
+        <a href="#" class="bg-slate-800 p-3 rounded-lg hover:bg-blue-600 transition-colors">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="bg-slate-800 p-3 rounded-lg hover:bg-blue-600 transition-colors">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="bg-slate-800 p-3 rounded-lg hover:bg-blue-600 transition-colors">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-slate-800 pt-8 text-center text-slate-400">
+    <p>&copy; 2025 {{ company.name }}. Todos los derechos reservados.</p>
+  </div>
+</footer>

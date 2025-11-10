@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer components {
+  .section-full {
+    @apply min-h-[calc(100vh)] flex flex-col justify-center pt-[80px];
+  }
+}

@@ -1,0 +1,17 @@
+<header [class.bg-white]="isScrolled()" [class.shadow-lg]="isScrolled()"
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+  <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="flex items-center gap-2 cursor-pointer">
+      <span class="text-2xl font-bold text-blue-600">ExpertosContables</span>
+    </div>
+    <div class="hidden md:flex items-center gap-6">
+      <a href="#servicios" class="hover:text-blue-600">Servicios</a>
+      <a href="#testimonios" class="hover:text-blue-600">Testimonios</a>
+      <a href="#team" class="hover:text-blue-600">Expertos</a>
+      <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+      <button (click)="openWhatsApp()" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+        Consulta Gratis
+      </button>
+    </div>
+  </nav>
+</header>

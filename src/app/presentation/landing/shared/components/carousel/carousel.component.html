@@ -1,0 +1,8 @@
+<div class="carousel3d-wrapper" [class.paused]="paused()" [style.--count]="4" (mouseenter)="onEnter()"
+  (mouseleave)="onLeave()">
+  <div class="box">
+    @for (item of items; track $index; let idx = $index) {
+    <app-card class="panel" [style.--i]="idx" [data]="item" />
+    }
+  </div>
+</div>

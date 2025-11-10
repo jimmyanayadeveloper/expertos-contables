@@ -1,0 +1,4 @@
+/* team.component.css */
+:host ::ng-deep .carousel-wrapper {
+  min-height: 420px;
+}

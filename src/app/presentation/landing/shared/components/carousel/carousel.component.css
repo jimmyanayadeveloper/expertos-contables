@@ -1,0 +1,45 @@
+:host {
+  display: block;
+  perspective: 1200px;
+}
+
+.carousel3d-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --count: 4;
+  --radius: 300px;
+  --cardW: 400px;
+  --cardH: 300px;
+}
+
+.paused .box {
+  animation-play-state: paused;
+}
+
+.box {
+  position: relative;
+  width: var(--cardW);
+  height: var(--cardH);
+  transform-style: preserve-3d;
+  animation: spin 15000ms linear infinite;
+}
+
+.panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--cardW);
+  height: var(--cardH);
+  border-radius: 25px;
+  transform-origin: center;
+  transform:
+    rotateY(calc((360deg / var(--count)) * var(--i)))
+    translateZ(var(--radius));
+}
+
+@keyframes spin {
+  from { transform: rotateY(0deg); }
+  to   { transform: rotateY(360deg); }
+}
